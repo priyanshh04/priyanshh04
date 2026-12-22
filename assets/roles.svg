@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="44" viewBox="0 0 620 44">
+<style>
+text{font:bold 21px monospace;fill:#63baff;text-anchor:middle}
+.role{opacity:0;animation:cycle 12s infinite}
+@keyframes cycle{0%,30%{opacity:1}33%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.role{animation:none}.first{opacity:1}}
+</style>
+<rect width="620" height="44" rx="10" fill="#080f1c"/>
+<text class="role first" x="310" y="29">Backend development / .NET + Angular</text>
+<text class="role" style="animation-delay:4s" x="310" y="29">Applied AI / NLP + document intelligence</text>
+<text class="role" style="animation-delay:8s" x="310" y="29">Content editor / Formula 1 enthusiast</text>
+</svg>

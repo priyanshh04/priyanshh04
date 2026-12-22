@@ -2,150 +2,121 @@
 
 # Hey, I'm Priyansh Gangwar 👋
 
-<img width="570" alt="Full-stack development, backend engineering and applied AI" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=1300&color=C084FC&background=0D1117&center=true&vCenter=true&width=570&height=52&lines=Full-Stack+Developer+in+the+Making;Backend+Engineering+%2F+System+Design;Machine+Learning+%2F+Applied+AI;Content+Editor+%2F+Formula+1+Enthusiast" />
+<img src="./assets/roles.svg" width="560" alt="Backend development, applied AI, content editing and Formula 1" />
 
-**Computer Science @ Galgotias University** &nbsp; · &nbsp; **Data Science @ IIT Madras**
+**Computer Science at Galgotias University** &nbsp; · &nbsp; **Data Science at IIT Madras**
 
-<a href="https://www.linkedin.com/in/priyansh-gangwar-955793307/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-21132F?style=for-the-badge&logo=linkedin&logoColor=C084FC&labelColor=0D1117" /></a>
-<a href="https://x.com/introversm"><img alt="@introversm" src="https://img.shields.io/badge/@introversm-21132F?style=for-the-badge&logo=x&logoColor=C084FC&labelColor=0D1117" /></a>
-<a href="https://github.com/priyanshh04?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-21132F?style=for-the-badge&logo=github&logoColor=C084FC&labelColor=0D1117" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=priyanshh04&label=Profile+views&color=21132F&style=flat-square" alt="Profile views" />
+[LinkedIn](https://www.linkedin.com/in/priyansh-gangwar-955793307/) &nbsp; · &nbsp; [𝕏 @introversm](https://x.com/introversm) &nbsp; · &nbsp; [All repositories ↗](https://github.com/priyanshh04?tab=repositories)
 
 </div>
 
+## 👨‍💻 About me
 
-## 🟣 About me
+I'm a student developer based in **Greater Noida, India**. I like building full-stack applications, especially the parts behind the screen. How should an API handle a failed request? Which jobs can run in the background? How can a reader check where an AI answer came from?
 
-I'm Priyansh, a student developer based in **Greater Noida, India**. I enjoy the backend side of full-stack development, especially designing APIs, working out how data should be stored and making background jobs reliable.
+- 🔭 **Building** [MORPH](https://github.com/priyanshh04/MORPH), a multilingual document assistant and my capstone project.
+- 🧩 **Learning** how to connect Angular clients to ASP.NET Core APIs and automate builds with Docker and GitHub Actions.
+- 🤝 **Open to** software engineering internships and collaborations on backend systems and applied AI.
 
-- 🔭 I'm building **[MORPH](https://github.com/priyanshh04/MORPH)**, a multilingual document assistant.
-- ⚙️ I'm learning how to build and deploy **ASP.NET Core** services with **Angular**, **Docker** and **GitHub Actions**.
-- 🧠 I'm exploring how retrieval can help language models answer questions using evidence from documents.
-- 🤝 I'm open to **software engineering internships** and collaborations on backend and AI projects.
+## 📊 GitHub activity
 
+[![Priyansh’s GitHub statistics and contribution calendar](./assets/activity.svg)](https://github.com/priyanshh04?tab=overview)
 
-## 🟣 Tech stack
+[Commit history](https://github.com/search?q=author%3Apriyanshh04&type=commits) · [Latest refresh](https://github.com/priyanshh04/priyanshh04/actions/workflows/profile.yml) · [How the numbers are calculated](SETUP.md#metrics)
 
-#### Languages
+## 🚀 Featured projects
 
-<img alt="Languages" src="https://skillicons.dev/icons?i=cs,python,java,js,ts,html,css&theme=dark" />
+### 📄 [MORPH](https://github.com/priyanshh04/MORPH) · Multilingual document intelligence
 
-<sub>C# · Python · Java · JavaScript · TypeScript · HTML · CSS</sub>
+Long documents are hard to navigate, especially when the reader needs an answer in another language. My capstone brings text extraction, document search and local language models into one workflow.
 
-#### Web development
+- Extract text from uploaded documents, including scans that need OCR.
+- Retrieve relevant passages for questions about the source.
+- Generate multilingual outputs for different audiences using local models through Ollama.
 
-<img alt="Web development" src="https://skillicons.dev/icons?i=dotnet,angular,nodejs,flask,vue,bootstrap&theme=dark" />
+`Node.js` `JavaScript` `Ollama` `RAG` `OCR`
 
-<sub>ASP.NET Core · Entity Framework Core · Angular · Node.js · Flask · Vue · Blazor</sub>
+---
 
-#### Databases & caching
+### 🏛️ [MDoNER DPR Assessment System](https://github.com/priyanshh04/MDoNER-DPR-Assessment-System) · Project review
 
-<img alt="Databases & caching" src="https://skillicons.dev/icons?i=mysql,sqlite,redis&theme=dark" />
+Our team built a tool to help reviewers compare Detailed Project Reports. It highlights potential risks, supports benchmarking and exports findings for further review. The interface supports English, Hindi and Assamese.
 
-<sub>SQL Server · MySQL · SQLite · Redis</sub>
+🏆 **Top three in the Smart India Hackathon 2025 university round.**
 
-#### AI & data science
+`Python` `Flask` `JavaScript` `HTML` `CSS`
 
-<img alt="AI & data science" src="https://skillicons.dev/icons?i=pytorch,sklearn,python&theme=dark" />
+---
 
-<sub>PyTorch · scikit-learn · Hugging Face · Ollama · pandas · NumPy</sub>
+### 🎓 [Examination Management Portal](https://github.com/priyanshh04/Examination-Management-Portal) · Full-stack development
 
-#### Cloud & developer tools
-
-<img alt="Cloud & developer tools" src="https://skillicons.dev/icons?i=aws,docker,git,githubactions,linux,postman,vscode,visualstudio&theme=dark" />
-
-<sub>AWS · Docker · Git · GitHub Actions · Linux · Postman · VS Code · Visual Studio</sub>
-
-
-## 🟣 Featured projects
-
-### 📄 [MORPH](https://github.com/priyanshh04/MORPH)
-
-![Multilingual document intelligence](https://img.shields.io/badge/Multilingual%20document%20intelligence-21132F?style=flat-square&logo=github&logoColor=C084FC)
-
-My capstone project. I’m combining OCR, retrieval and local language models so readers can ask questions about long documents and get answers in their preferred language.
-
-`Node.js` `Ollama` `RAG` `OCR`
-
-### 🏛️ [MDoNER DPR Assessment System](https://github.com/priyanshh04/MDoNER-DPR-Assessment-System)
-
-![Project report review](https://img.shields.io/badge/Project%20report%20review-21132F?style=flat-square&logo=github&logoColor=C084FC)
-
-Reviewers can compare detailed project reports, flag risks and export their findings. Our team placed **in the top three at the university round of Smart India Hackathon 2025**.
-
-`Python` `Flask` `JavaScript`
-
-### 🎓 [Examination Management Portal](https://github.com/priyanshh04/Examination-Management-Portal)
-
-![Full-stack application](https://img.shields.io/badge/Full-stack%20application-21132F?style=flat-square&logo=github&logoColor=C084FC)
-
-Students book exams, administrators assign examiners, and examiners record evaluations. Role-based access keeps each workflow separate, while Celery handles background jobs.
+Students book exams, administrators assign examiners and examiners record evaluations. Each role has its own permissions. The portal also handles result publication, history exports and background reporting.
 
 `Flask` `Vue.js` `SQLite` `Redis` `Celery`
 
-### 🏦 [Banking Complaint Classification](https://github.com/priyanshh04/NLP_based_accurator)
+---
 
-![Natural language processing](https://img.shields.io/badge/Natural%20language%20processing-21132F?style=flat-square&logo=github&logoColor=C084FC)
+### 🏦 [Banking Complaint Classification](https://github.com/priyanshh04/NLP_based_accurator) · NLP
 
-I compared keyword rules with zero-shot classification on eight sample complaints. BART classified **6 of 8** correctly, compared with **3 of 8** for the rules. A separate DistilBERT model analyzes sentiment.
+“I sent money but the receiver did not get it” describes a transfer problem without using the word *transfer*. I used examples like this to compare keyword matching with zero-shot classification.
 
-`Python` `Hugging Face` `PyTorch`
+| Method | Correct predictions | Accuracy |
+|---|---:|---:|
+| Keyword rules | 3 / 8 | 37.5% |
+| BART zero-shot classification | 6 / 8 | 75.0% |
 
-### 📊 [Sentiment Analysis](https://github.com/priyanshh04/sentiment_analysis_project)
+These results cover eight demonstration complaints. A separate DistilBERT model estimates sentiment.
 
-![Machine learning](https://img.shields.io/badge/Machine%20learning-21132F?style=flat-square&logo=github&logoColor=C084FC)
+`Python` `PyTorch` `Hugging Face` `BART` `DistilBERT`
 
-I compared five classifiers on roughly 15,000 examples, plotted their ROC curves and built a Flask interface for trying out predictions on new text.
+---
 
-`Python` `scikit-learn` `pandas` `Flask`
+### 📈 [Sentiment Analysis](https://github.com/priyanshh04/sentiment_analysis_project) · Machine learning
 
-<p align="center"><a href="https://github.com/priyanshh04?tab=repositories"><img alt="Explore_all_projects" src="https://img.shields.io/badge/Explore_all_projects-21132F?style=for-the-badge&logo=github&logoColor=C084FC&labelColor=0D1117" /></a></p>
+I compared five classifiers on roughly 15,000 examples. The project includes text preprocessing, evaluation with ROC curves and a Flask interface where users can type a sentence and see a prediction.
 
-## 🟣 Education & training
+`Python` `scikit-learn` `pandas` `Matplotlib` `Flask`
 
-| Institution | Programme |
-| --- | --- |
-| Galgotias University | B.Tech in Computer Science and Engineering · 2023–2027 |
-| IIT Madras | BS in Data Science and Applications · 2024–2028 |
+## 🛠️ Tech stack
+
+<img src="./assets/tools.svg" alt="C sharp, Python, Java, JavaScript, TypeScript, .NET, Angular, Vue, Node.js, Docker, Git and SQL" width="100%" />
+
+| Area | Tools and techniques |
+|---|---|
+| Backend | C#, ASP.NET Core, Entity Framework Core, LINQ, Flask, Node.js |
+| Frontend | TypeScript, JavaScript, Angular, Vue.js, Blazor, Bootstrap |
+| Storage | SQL Server, SQLite, MySQL, Redis |
+| AI & data | PyTorch, Hugging Face, scikit-learn, pandas, NumPy, Ollama |
+| Development | Git, GitHub Actions, Docker, WSL, Linux, Postman, Visual Studio |
+
+## 🎓 Education & experience
+
+**Galgotias University** · B.Tech in Computer Science and Engineering · 2023–2027  
+**IIT Madras** · BS in Data Science and Applications · 2024–2028
+
+| Organization | Experience |
+|---|---|
 | HCLTech | .NET Full Stack training |
 | AWS Academy | Generative AI internship |
 | LaunchED Global | Python and Data Science internship |
 
-**Additional coursework** · AWS Cloud Foundations, Machine Learning Foundations, Natural Language Processing and Oracle SQL.
+<details>
+<summary>Courses and certifications</summary>
 
+- AWS Academy Cloud Foundations, Machine Learning Foundations and Natural Language Processing
+- Oracle SQL
+- GUVI coursework in Python, Java and data analytics
 
-## 🟣 GitHub activity
+</details>
 
-<div align="center">
+## 🏎️ Beyond code
 
-<a href="https://github.com/priyanshh04?tab=overview"><img width="535" alt="Contribution streak" src="https://streak-stats.demolab.com?user=priyanshh04&background=0D1117&border=21132F&ring=C084FC&fire=C084FC&currStreakLabel=C084FC&sideLabels=E9D5FF&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=21132F" /></a>
-
-<br/>
-
-<a href="https://github.com/priyanshh04?tab=repositories"><img width="400" alt="Language distribution in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshh04&layout=compact&langs_count=8&bg_color=0D1117&title_color=C084FC&text_color=E9D5FF&border_color=21132F&card_width=400" /></a>
-
-[Commit history](https://github.com/search?q=author%3Apriyanshh04&type=commits) &nbsp; · &nbsp; [Contribution calendar](https://github.com/priyanshh04?tab=overview#year-list-container)
-
-</div>
-
-
-## 🟣 Beyond code
-
-I'm a **content editor** and a **Formula 1 enthusiast**. I can spend an evening trimming a few frames from an edit or debating whether a team should have pitted a lap earlier. I also take photographs and write poetry.
-
----
+I'm a **content editor** and a **Formula 1 enthusiast**. I enjoy the timing behind a good cut almost as much as the strategy behind a pit stop. I also write poetry and take photographs.
 
 <div align="center">
 
 ### Let's connect
 
-Working on a backend project, experimenting with NLP or following the next race weekend?
-
-<a href="https://www.linkedin.com/in/priyansh-gangwar-955793307/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-21132F?style=for-the-badge&logo=linkedin&logoColor=C084FC&labelColor=0D1117" /></a>
-<a href="https://x.com/introversm"><img alt="@introversm" src="https://img.shields.io/badge/@introversm-21132F?style=for-the-badge&logo=x&logoColor=C084FC&labelColor=0D1117" /></a>
-<a href="https://github.com/priyanshh04?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-21132F?style=for-the-badge&logo=github&logoColor=C084FC&labelColor=0D1117" /></a>
+[Message me on LinkedIn](https://www.linkedin.com/in/priyansh-gangwar-955793307/) &nbsp; • &nbsp; [Follow @introversm on 𝕏](https://x.com/introversm)
 
 </div>

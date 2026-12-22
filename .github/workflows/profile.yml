@@ -1,0 +1,31 @@
+name: Refresh profile
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['README.md', 'scripts/**', '.github/workflows/profile.yml']
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+permissions:
+  contents: write
+concurrency: profile-refresh
+jobs:
+  refresh:
+    if: github.repository == 'priyanshh04/priyanshh04' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/test_profile.py
+      - name: Fetch GitHub data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/profile.py
+      - name: Publish changed graphic
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/activity.svg
+          git diff --cached --quiet && exit 0
+          git commit -m 'Update GitHub activity card'
+          git push origin HEAD:main
