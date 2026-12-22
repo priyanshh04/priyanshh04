@@ -212,7 +212,6 @@ A machine learning project focused on text classification, sentiment prediction 
 ## 🏆 Achievements & Certifications
 
 - 🥇 Top 3 in the Smart India Hackathon 2025 university round.
-- ⚽ National-level football player.
 - ☁️ AWS Academy Cloud Foundations.
 - 🤖 AWS Academy Machine Learning Foundations.
 - 🧠 AWS Academy Natural Language Processing.
