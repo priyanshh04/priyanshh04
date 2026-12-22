@@ -65,7 +65,7 @@ def streak(values):
 
 def render(data,now,starter=False):
     blue='#55adff'; pale='#a7bdd7'; white='#f0f6ff'
-    s=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 625" font-family="DejaVu Sans,Arial,sans-serif"><rect width="1000" height="625" rx="22" fill="#080f1c"/><path d="M28 1H972" stroke="#218aff" stroke-width="3"/>']
+    s=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 675" font-family="DejaVu Sans,Arial,sans-serif"><rect width="1000" height="675" rx="22" fill="#080f1c"/><path d="M28 1H972" stroke="#218aff" stroke-width="3"/>']
     def txt(x,y,t,size=16,col=pale,b=False):
         s.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{col}" font-weight="{700 if b else 400}">{escape(str(t))}</text>')
     def rect(x,y,w,h,col,r=4):
@@ -107,10 +107,24 @@ def render(data,now,starter=False):
         txt(35,591,'Days with contributions',15)
         txt(425,463,'Languages by code size',19,white,True)
         langs=Counter(data['languages']); total=sum(langs.values())
-        for i,(n,v) in enumerate(langs.most_common(5)):
-            y=490+i*26
-            txt(425,y,n[:17],15);rect(606,y-11,268,10,'#172a43');rect(606,y-11,round(268*v/total,2),10,blue)
-            txt(893,y,f'{100*v/total:.1f}%',15,white)
+        from math import tau
+        palette=['#54afff','#ff914e','#ffda52','#ff6483','#43e3b1','#b799ff']
+        rows=langs.most_common(5)
+        rest=total-sum(v for n,v in rows)
+        if rest: rows.append(('Other',rest))
+        circumference=tau*68
+        offset=0
+        for i,(n,v) in enumerate(rows):
+            color=palette[i]
+            length=circumference*v/total
+            gap=min(3,length*.15) if len(rows)>1 else 0
+            s.append(f'<circle cx="520" cy="563" r="68" fill="none" stroke="{color}" stroke-width="26" transform="rotate(-90 520 563)" stroke-dasharray="{length-gap} {circumference-length+gap}" stroke-dashoffset="{-offset}"><title>{escape(n)} {100*v/total:.1f}%</title></circle>')
+            offset+=length
+            y=498+i*28
+            rect(653,y-12,13,13,color,6)
+            txt(679,y,n[:20],16,white)
+            txt(895,y,f'{100*v/total:.1f}%',16,color,True)
+        txt(488,570,'100%',22,white,True)
     result=''.join(s)+'</svg>'
     ElementTree.fromstring(result)
     return result
