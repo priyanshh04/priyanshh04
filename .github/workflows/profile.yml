@@ -25,7 +25,10 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/activity.svg
+          version=$(git hash-object assets/activity.svg)
+          sed -i -E "s|src=\"[.]/assets/activity[.]svg([?]v=[[:alnum:]]+)?\"|src=\"https://raw.githubusercontent.com/priyanshh04/priyanshh04/main/assets/activity.svg?v=$version\"|g" README.md
+          sed -i -E "s|(raw.githubusercontent.com/priyanshh04/priyanshh04/main/assets/activity[.]svg[?]v=)[[:alnum:]]+|\\1$version|g" README.md
+          git add assets/activity.svg README.md
           git diff --cached --quiet && exit 0
           git commit -m 'Update GitHub activity card'
           git push origin HEAD:main
