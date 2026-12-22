@@ -101,7 +101,8 @@ def render(data,now,starter=False):
             txt(35+i*190,512,n);txt(35+i*190,549,v,26,blue,True)
         txt(35,594,'First Actions run replaces this project snapshot with account statistics.',17)
     else:
-        txt(35,463,'Daily streaks',19,white,True)
+        s.append('<g transform="translate(35 438)"><path fill="#ff732e" d="M12 0C14 9 5 9 6 17Q3 15 3 11C-3 20 3 29 12 29C23 29 28 17 20 9L19 15Q20 6 12 0Z"/><path fill="#ffdc63" d="M12 14C13 20 6 20 8 26Q12 31 17 26Q20 21 12 14Z"/></g>')
+        txt(69,463,'Daily streaks',19,white,True)
         for i,(n,v) in enumerate([('Current',run),('Best in 52 weeks',best)]):
             txt(35+i*169,521,v,34,blue,True);txt(35+i*169,551,n,16)
         txt(35,591,'Days with contributions',15)
