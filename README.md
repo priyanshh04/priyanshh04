@@ -38,7 +38,7 @@ I enjoy understanding how systems work, designing APIs, working with databases, 
 - 🚀 Building MORPH, a multilingual document intelligence platform.
 - 🧠 Exploring Generative AI, NLP, RAG and open-source language models.
 - ⚙️ Learning system design, microservices, cloud computing and DevOps.
-- 🤝 Open to internships, collaborative projects and software development opportunities.
+- 🤝 Open to software development opportunities, internships, and collaborative projects.
 - 📍 Based in Greater Noida, India.
 
 Outside of programming, I'm a content editor and a Formula 1 enthusiast.
