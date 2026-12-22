@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey there, I'm Priyansh Gangwar 👋
+# Hey there, I'm Priyansh 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Aspiring+Full+Stack+Software+Developer;Backend+Development+%7C+System+Design;Artificial+Intelligence+%26+Machine+Learning;Computer+Science+%26+Data+Science;Always+Learning%2C+Always+Building" alt="Animated introduction" />
 
