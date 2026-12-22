@@ -50,7 +50,7 @@ Outside of programming, I'm a content editor and a Formula 1 enthusiast.
 | Degree | Institution | Duration |
 |--------|-------------|----------|
 | B.Tech in Computer Science and Engineering | Galgotias University | 2023 – 2027 |
-| BS in Data Science and Applications | Indian Institute of Technology Madras | 2024 – 2028 |
+| BS in Data Science and Applications (Online) | Indian Institute of Technology Madras | 2024 – 2028 |
 
 ---
 
@@ -192,7 +192,7 @@ A machine learning project focused on text classification, sentiment prediction 
 
 | Organization | Domain |
 |--------------|--------|
-| HCLTech | .NET Full Stack Training |
+| HCLTech | .NET Full Stack Training (Ongoing) |
 | AWS Academy | Generative AI Internship |
 | LaunchED Global | Python and Data Science Internship |
 
