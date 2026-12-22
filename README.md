@@ -1,451 +1,75 @@
-<div align="center">
-
-# Hi, I'm Priyansh Gangwar.
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=550&lines=Full+Stack+Developer;Backend+Engineering+%26+System+Design;Artificial+Intelligence+%26+Machine+Learning;Content+Editor+%26+Formula+1+Enthusiast" alt="Introduction" />
-
-<br/>
-
-<sub>COMPUTER SCIENCE &nbsp; / &nbsp; DATA SCIENCE &nbsp; / &nbsp; SOFTWARE ENGINEERING</sub>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/priyansh-gangwar-955793307/">
-  <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF" />
-</a>
-<a href="https://x.com/introversm">
-  <img src="https://img.shields.io/badge/@introversm-161B22?style=for-the-badge&logo=x&logoColor=white" />
-</a>
-<a href="https://github.com/priyanshh04?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-161B22?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=priyanshh04&label=PROFILE+VIEWS&color=30363D&style=flat-square" />
-
-<br/><br/>
-
-[About](#about) &nbsp; · &nbsp;
-[Tech Stack](#tech-stack) &nbsp; · &nbsp;
-[Projects](#projects) &nbsp; · &nbsp;
-[Experience](#experience) &nbsp; · &nbsp;
-[Statistics](#statistics) &nbsp; · &nbsp;
-[Connect](#connect)
-
-</div>
-
----
-
-<a id="about"></a>
-
-## 01 &nbsp; / &nbsp; About Me
-
-I'm a Computer Science and Data Science student based in India, interested in building scalable backend systems, full-stack applications and intelligent software.
-
-I enjoy exploring how software works under the hood, from database design and API architecture to machine learning and distributed systems.
-
-Currently, I'm focused on the **.NET ecosystem, backend engineering, system design and applied artificial intelligence**.
-
-```typescript
-const priyansh = {
-    location: "Greater Noida, India",
-    education: [
-        "B.Tech CSE — Galgotias University",
-        "BS Data Science — IIT Madras"
-    ],
-    focus: [
-        "Full Stack Development",
-        "Backend Engineering",
-        "Artificial Intelligence",
-        "System Design"
-    ],
-    currentlyBuilding: "MORPH",
-    currentlyLearning: [".NET", "Microservices", "DevOps", "RAG"],
-    interests: ["AI & Tech", "Formula 1", "Content Editing", "Photography", "Poetry"],
-    openTo: ["Software Engineering Roles", "Internships", "Collaborations"]
-};
-```
-
-<details>
-<summary><b>🎓 Education</b></summary>
-
-<br/>
-
-| Institution | Programme | Duration |
-|:-----------|:----------|:---------|
-| Galgotias University | B.Tech in Computer Science and Engineering | 2023 – 2027 |
-| IIT Madras | BS in Data Science and Applications | 2024 – 2028 |
-
-</details>
-
-<details>
-<summary><b>🎯 What I'm currently exploring</b></summary>
-
-<br/>
-
-- Advanced C# and ASP.NET Core
-- RESTful APIs and database architecture
-- Angular and full-stack application development
-- Microservices and distributed systems
-- Docker, CI/CD and cloud infrastructure
-- Large Language Models and Generative AI
-- Retrieval-Augmented Generation
-- Data Structures and Algorithms
-
-</details>
-
----
-
-<a id="tech-stack"></a>
-
-## 02 &nbsp; / &nbsp; Tech Stack
-
-<div align="center">
-
-#### Languages
-
-<img src="https://skillicons.dev/icons?i=cs,python,java,js,ts,html,css&theme=dark" />
-
-<br/>
-
-#### Frameworks & Libraries
-
-<img src="https://skillicons.dev/icons?i=dotnet,angular,nodejs,flask,vue,bootstrap&theme=dark" />
-
-<br/>
-
-#### Artificial Intelligence & Data Science
-
-<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Hugging_Face-161B22?style=flat-square&logo=huggingface&logoColor=FFD21E" />
-<img src="https://img.shields.io/badge/Ollama-161B22?style=flat-square&logo=ollama&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=4DABCF" />
-<img src="https://img.shields.io/badge/Jupyter-161B22?style=flat-square&logo=jupyter&logoColor=F37626" />
-
-<br/>
-
-#### Databases & Storage
-
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,redis&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/SQL_Server-161B22?style=flat-square&logoColor=white" />
-<img src="https://img.shields.io/badge/Entity_Framework_Core-161B22?style=flat-square&logo=dotnet&logoColor=9B7BFF" />
-
-<br/>
-
-#### Cloud, DevOps & Tools
-
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,githubactions,linux,ubuntu,postman,vscode,visualstudio&perline=10&theme=dark" />
-
-</div>
-
-<br/>
-
-<details>
-<summary><b>View technical competencies</b></summary>
-
-<br/>
-
-| Domain | Technologies & Concepts |
-|:-------|:------------------------|
-| Backend | ASP.NET Core, REST APIs, MVC, LINQ, Node.js |
-| Frontend | Angular, Blazor, Vue.js, Bootstrap |
-| Database | SQL Server, MySQL, SQLite, Redis |
-| Architecture | OOP, System Design, Microservices |
-| AI & ML | NLP, Transformers, RAG, Machine Learning |
-| DevOps | Docker, GitHub Actions, CI/CD, WSL |
-| Development | Git, GitHub, Postman, Visual Studio |
-
-</details>
-
----
-
-<a id="projects"></a>
-
-## 03 &nbsp; / &nbsp; Selected Projects
-
-<sub>Click on a project to explore its implementation, features and technology stack.</sub>
-
-<br/><br/>
-
-<details open>
-<summary><b>01 &nbsp; — &nbsp; MORPH</b> &nbsp; · &nbsp; Multilingual Document Intelligence</summary>
-
-<br/>
-
-An AI-powered document intelligence platform that transforms complex documents into structured, multilingual and audience-specific outputs.
-
-**Key Features**
-
-- Multi-format document processing
-- OCR and intelligent text extraction
-- Retrieval-Augmented Generation
-- Document-based conversational AI
-- Local language model integration
-- Multilingual content generation
-
-`JavaScript` `Node.js` `Ollama` `NLP` `RAG` `OCR`
-
-<br/>
-
-<a href="https://github.com/priyanshh04/MORPH">
-<img src="https://img.shields.io/badge/Explore_Repository-238636?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</details>
-
-<br/>
-
-<details>
-<summary><b>02 &nbsp; — &nbsp; MDoNER</b> &nbsp; · &nbsp; DPR Assessment System</summary>
-
-<br/>
-
-An AI-assisted platform designed to evaluate Detailed Project Reports, identify potential risks and support project assessment.
-
-**Key Features**
-
-- Automated document assessment
-- Risk identification and benchmarking
-- Multilingual support
-- Report generation and evaluation
-
-🏆 **Top 3 — Smart India Hackathon 2025, University Round**
-
-`Python` `Flask` `JavaScript` `HTML` `CSS`
-
-<br/>
-
-<a href="https://github.com/priyanshh04/MDoNER-DPR-Assessment-System">
-<img src="https://img.shields.io/badge/Explore_Repository-238636?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</details>
-
-<br/>
-
-<details>
-<summary><b>03 &nbsp; — &nbsp; Examination Management Portal</b> &nbsp; · &nbsp; Full Stack</summary>
-
-<br/>
-
-A role-based examination management platform that handles administrative workflows, examination scheduling, evaluation and result publication.
-
-**Key Features**
-
-- Role-based authentication and authorization
-- Examination scheduling and bookings
-- Examiner assignment
-- Result evaluation and publication
-- Asynchronous background processing
-
-`Python` `Flask` `Vue.js` `SQLite` `Redis` `Celery`
-
-<br/>
-
-<a href="https://github.com/priyanshh04/Examination-Management-Portal">
-<img src="https://img.shields.io/badge/Explore_Repository-238636?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</details>
-
-<br/>
-
-<details>
-<summary><b>04 &nbsp; — &nbsp; Banking Complaint Classification</b> &nbsp; · &nbsp; NLP</summary>
-
-<br/>
-
-An experimental NLP application that classifies banking complaints and analyzes customer sentiment using pretrained Transformer models.
-
-**Key Features**
-
-- Zero-shot text classification
-- Sentiment analysis
-- Rule-based classification comparison
-- Confidence score generation
-- Confusion matrix visualization
-
-**Experimental Results**
-
-| Approach | Accuracy |
-|:---------|---------:|
-| Rule-Based Classification | 37.50% |
-| NLP-Based Classification | 75.00% |
-
-<sub>Results obtained on a demonstration dataset of eight complaints.</sub>
-
-<br/><br/>
-
-`Python` `BART` `DistilBERT` `Hugging Face` `PyTorch`
-
-<br/>
-
-<a href="https://github.com/priyanshh04/NLP_based_accurator">
-<img src="https://img.shields.io/badge/Explore_Repository-238636?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</details>
-
-<br/>
-
-<details>
-<summary><b>05 &nbsp; — &nbsp; Sentiment Analysis</b> &nbsp; · &nbsp; Machine Learning</summary>
-
-<br/>
-
-A machine learning project for text classification, sentiment prediction and comparative analysis of multiple classification algorithms.
-
-**Key Features**
-
-- Text preprocessing
-- Five classification models
-- Comparative performance evaluation
-- ROC curve analysis
-- Interactive prediction interface
-
-`Python` `Flask` `Scikit-learn` `Pandas` `Matplotlib`
-
-<br/>
-
-<a href="https://github.com/priyanshh04/sentiment_analysis_project">
-<img src="https://img.shields.io/badge/Explore_Repository-238636?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</details>
-
-<br/>
-
-<div align="center">
-
-<a href="https://github.com/priyanshh04?tab=repositories">
-<img src="https://img.shields.io/badge/View_All_Repositories_→-161B22?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<a id="experience"></a>
-
-## 04 &nbsp; / &nbsp; Experience & Achievements
-
-| Organization | Programme | Domain |
-|:-------------|:----------|:-------|
-| **HCLTech** | Technical Training (Ongoing) | .NET Full Stack Development |
-| **AWS Academy** | Internship | Generative AI |
-| **LaunchED Global** | Internship | Python & Data Science |
-
-<details>
-<summary><b>🏆 Achievements & Certifications</b></summary>
-
-<br/>
-
-- Top 3 in the Smart India Hackathon 2025 university round.
-- AWS Academy Cloud Foundations.
-- AWS Academy Machine Learning Foundations.
-- AWS Academy Natural Language Processing.
-- Generative AI Internship.
-- Python and Data Science Training.
-- SQL, Java and Python Certifications.
-
-</details>
-
----
-
-<a id="statistics"></a>
-
-## 05 &nbsp; / &nbsp; GitHub Activity
-
-<div align="center">
-
-<img width="75%" src="https://streak-stats.demolab.com?user=priyanshh04&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&currStreakNum=58A6FF&sideNums=58A6FF&stroke=30363D" alt="GitHub contribution streak" />
-
-<br/><br/>
-
-<a href="https://github.com/priyanshh04?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_My_Code-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" />
-</a>
-<a href="https://github.com/search?q=author%3Apriyanshh04&type=commits">
-<img src="https://img.shields.io/badge/View_Commits-161B22?style=for-the-badge&logo=git&logoColor=F05032" />
-</a>
-
-</div>
-
----
-
-## 06 &nbsp; / &nbsp; Beyond Code
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏎️ Formula 1
-
-Race weekends, qualifying sessions, tyre strategies and the engineering behind every millisecond.
-
-</td>
-<td width="50%" valign="top">
-
-### 🎬 Content Editing
-
-Visual storytelling, creative direction, transitions and finding the right rhythm for every frame.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📷 Photography
-
-Capturing everyday moments, perspectives and details that often go unnoticed.
-
-</td>
-<td width="50%" valign="top">
-
-### ✍️ Poetry
-
-Putting thoughts into words and occasionally finding meaning between the lines.
-
-</td>
-</tr>
-</table>
-
----
-
-<a id="connect"></a>
-
-<div align="center">
-
-## Let's build something together.
-
-Always open to conversations about software engineering, artificial intelligence, creative projects and new opportunities.
-
-<br/>
-
-<a href="https://www.linkedin.com/in/priyansh-gangwar-955793307/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://x.com/introversm">
-<img src="https://img.shields.io/badge/Twitter_%2F_X-000000?style=for-the-badge&logo=x&logoColor=white" />
-</a>
-<a href="https://github.com/priyanshh04">
-<img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<sub>Designed with curiosity. Built with patience.</sub>
-
-<br/><br/>
-
-[↑ Back to top](#hi-im-priyansh-gangwar)
-
+<div align="center">Hey, I'm Priyansh Gangwar 👋
+<img width="570" alt="Full-stack development, backend engineering and applied AI" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=1300&color=C084FC&background=0D1117&center=true&vCenter=true&width=570&height=52&lines=Full-Stack+Developer+in+the+Making;Backend+Engineering+%2F+System+Design;Machine+Learning+%2F+Applied+AI;Content+Editor+%2F+Formula+1+Enthusiast" />Computer Science @ Galgotias University   ·   Data Science @ IIT Madras
+
+<a href="https://www.linkedin.com/in/priyansh-gangwar-955793307/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-21132F?style=for-the-badge&logo=linkedin&logoColor=C084FC&labelColor=0D1117" /></a>
+<a href="https://x.com/introversm"><img alt="@introversm" src="https://img.shields.io/badge/@introversm-21132F?style=for-the-badge&logo=x&logoColor=C084FC&labelColor=0D1117" /></a>
+<a href="https://github.com/priyanshh04?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-21132F?style=for-the-badge&logo=github&logoColor=C084FC&labelColor=0D1117" /></a>
+
+
+
+<img src="https://komarev.com/ghpvc/?username=priyanshh04&label=Profile+views&color=21132F&style=flat-square" alt="Profile views" /></div>🟣 About me
+I'm Priyansh, a student developer based in Greater Noida, India. I enjoy the backend side of full-stack development, especially designing APIs, working out how data should be stored and making background jobs reliable.
+- 🔭 I'm building MORPH, a multilingual document assistant.
+- ⚙️ I'm learning how to build and deploy ASP.NET Core services with Angular, Docker and GitHub Actions.
+- 🧠 I'm exploring how retrieval can help language models answer questions using evidence from documents.
+- 🤝 I'm open to software engineering internships and collaborations on backend and AI projects.
+🟣 Tech stack
+Languages
+<img alt="Languages" src="https://skillicons.dev/icons?i=cs,python,java,js,ts,html,css&theme=dark" /><sub>C# · Python · Java · JavaScript · TypeScript · HTML · CSS</sub>
+Web development
+<img alt="Web development" src="https://skillicons.dev/icons?i=dotnet,angular,nodejs,flask,vue,bootstrap&theme=dark" /><sub>ASP.NET Core · Entity Framework Core · Angular · Node.js · Flask · Vue · Blazor</sub>
+Databases & caching
+<img alt="Databases & caching" src="https://skillicons.dev/icons?i=mysql,sqlite,redis&theme=dark" /><sub>SQL Server · MySQL · SQLite · Redis</sub>
+AI & data science
+<img alt="AI & data science" src="https://skillicons.dev/icons?i=pytorch,sklearn,python&theme=dark" /><sub>PyTorch · scikit-learn · Hugging Face · Ollama · pandas · NumPy</sub>
+Cloud & developer tools
+<img alt="Cloud & developer tools" src="https://skillicons.dev/icons?i=aws,docker,git,githubactions,linux,postman,vscode,visualstudio&theme=dark" /><sub>AWS · Docker · Git · GitHub Actions · Linux · Postman · VS Code · Visual Studio</sub>
+🟣 Featured projects
+📄 MORPH
+
+My capstone project. I’m combining OCR, retrieval and local language models so readers can ask questions about long documents and get answers in their preferred language.
+
+Node.js Ollama RAG OCR
+🏛️ MDoNER DPR Assessment System
+
+Reviewers can compare detailed project reports, flag risks and export their findings. Our team placed in the top three at the university round of Smart India Hackathon 2025.
+
+Python Flask JavaScript
+🎓 Examination Management Portal
+
+Students book exams, administrators assign examiners, and examiners record evaluations. Role-based access keeps each workflow separate, while Celery handles background jobs.
+
+Flask Vue.js SQLite Redis Celery
+🏦 Banking Complaint Classification
+
+I compared keyword rules with zero-shot classification on eight sample complaints. BART classified 6 of 8 correctly, compared with 3 of 8 for the rules. A separate DistilBERT model analyzes sentiment.
+
+Python Hugging Face PyTorch
+📊 Sentiment Analysis
+
+I compared five classifiers on roughly 15,000 examples, plotted their ROC curves and built a Flask interface for trying out predictions on new text.
+
+Python scikit-learn pandas Flask
+<p align="center"><a href="https://github.com/priyanshh04?tab=repositories"><img alt="Explore_all_projects" src="https://img.shields.io/badge/Explore_all_projects-21132F?style=for-the-badge&logo=github&logoColor=C084FC&labelColor=0D1117" /></a></p>🟣 Education & training
+Institution	Programme
+Galgotias University	B.Tech in Computer Science and Engineering · 2023–2027
+IIT Madras	BS in Data Science and Applications · 2024–2028
+HCLTech	.NET Full Stack training
+AWS Academy	Generative AI internship
+LaunchED Global	Python and Data Science internship
+Additional coursework · AWS Cloud Foundations, Machine Learning Foundations, Natural Language Processing and Oracle SQL.
+🟣 GitHub activity
+<div align="center"><a href="https://github.com/priyanshh04?tab=overview"><img width="535" alt="Contribution streak" src="https://streak-stats.demolab.com?user=priyanshh04&background=0D1117&border=21132F&ring=C084FC&fire=C084FC&currStreakLabel=C084FC&sideLabels=E9D5FF&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=21132F" /></a>
+
+<a href="https://github.com/priyanshh04?tab=repositories"><img width="400" alt="Language distribution in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshh04&layout=compact&langs_count=8&bg_color=0D1117&title_color=C084FC&text_color=E9D5FF&border_color=21132F&card_width=400" /></a>
+
+Commit history   ·   Contribution calendar
+</div>🟣 Beyond code
+I'm a content editor and a Formula 1 enthusiast. I can spend an evening trimming a few frames from an edit or debating whether a team should have pitted a lap earlier. I also take photographs and write poetry.
+<div align="center">Let's connect
+Working on a backend project, experimenting with NLP or following the next race weekend?
+
+<a href="https://www.linkedin.com/in/priyansh-gangwar-955793307/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-21132F?style=for-the-badge&logo=linkedin&logoColor=C084FC&labelColor=0D1117" /></a>
+<a href="https://x.com/introversm"><img alt="@introversm" src="https://img.shields.io/badge/@introversm-21132F?style=for-the-badge&logo=x&logoColor=C084FC&labelColor=0D1117" /></a>
+<a href="https://github.com/priyanshh04?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-21132F?style=for-the-badge&logo=github&logoColor=C084FC&labelColor=0D1117" /></a>
 </div>
