@@ -76,7 +76,10 @@ def render(data,now,starter=False):
     vals=[data['days'].get(str(d),0) for d in days]
     run,best=streak(vals[:-1] if not vals[-1] else vals)
     txt(33,46,'FEATURED REPOSITORIES' if starter else 'GITHUB   /   PUBLIC ACTIVITY',19,blue,True)
-    txt(660,46,'Snapshot    '+now.strftime('%d %b %Y' if starter else '%d %b %Y   %H:%M UTC'),15)
+    utc=now.replace(tzinfo=timezone.utc) if now.tzinfo is None else now.astimezone(timezone.utc)
+    ist=utc.astimezone(timezone(timedelta(hours=5,minutes=30)))
+    txt(620,30,utc.strftime('%d %b %Y    %H:%M UTC'),16)
+    txt(620,54,ist.strftime('%d %b %Y    %I:%M %p IST'),16,blue)
     metrics=[('Commits found',sum(data['counts'])),('Projects',5),('Active days',sum(v>0 for v in vals)),('Peak day',max(vals))] if starter else [('All-time commits',data['commits']),('Public repos',data['repos']),('Stars received',data['stars']),('Followers',data['followers'])]
     for i,(label,value) in enumerate(metrics):
         x=34+240*i
@@ -134,7 +137,7 @@ def save(data,now):
     previous=OUT.read_text() if OUT.exists() else ''
     import re
     new=render(data,now)
-    def stable(v):return re.sub(r'\d\d:\d\d UTC','UTC',v)
+    def stable(v):return re.sub(r'\d\d:\d\d (?:[AP]M )?(UTC|IST)',r'\1',v)
     if stable(previous)==stable(new):return
     temp=OUT.with_suffix('.tmp')
     temp.write_text(new,encoding='utf-8')
