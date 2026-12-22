@@ -203,7 +203,7 @@ A machine learning project focused on text classification, sentiment prediction 
 
 | Organization | Domain |
 |--------------|--------|
-| HCLTech | .NET Full Stack Training |
+| HCLTech | .NET Full Stack Training (Ongoing) |
 | AWS Academy | Generative AI Internship |
 | LaunchED Global | Python and Data Science Internship |
 
