@@ -20,7 +20,7 @@
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=priyanshh04&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=priyanshh04&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
 
 </div>
 
@@ -267,7 +267,7 @@ I'm always interested in discussing software engineering, artificial intelligenc
 
 ### Thanks for visiting my profile! 👋
 
-*Still learning. Still building. Still curious.*
+*Still learning. Still building.*
 
 </div>
 
