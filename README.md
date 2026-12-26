@@ -265,7 +265,7 @@ I'm always interested in discussing software engineering, artificial intelligenc
 
 <div align="center">
 
-### Thanks for visiting my profile! 👋
+### Thanks for visiting my profile :)
 
 *Still learning. Still building.*
 
