@@ -228,7 +228,7 @@ A machine learning project focused on text classification, sentiment prediction 
 <div align="center">
 
 <a href="https://github.com/priyanshh04?tab=overview">
-  <img src="https://raw.githubusercontent.com/priyanshh04/priyanshh04/main/assets/activity.svg?v=b830e6e4ddfdb5c91e0e67be6bbd8cc39b74fb0a" width="100%" alt="Total commit contributions, repositories, stars, followers, 52-week contribution calendar, streaks and most-used languages" />
+  <img src="https://raw.githubusercontent.com/priyanshh04/priyanshh04/main/assets/activity.svg?v=64e4ae7c75b5a0f35ded8e48a4a2a5fc4cae2200" width="100%" alt="Total commit contributions, repositories, stars, followers, 52-week contribution calendar, streaks and most-used languages" />
 </a>
 
 [Commit history](https://github.com/search?q=author%3Apriyanshh04&type=commits) · [Latest refresh](https://github.com/priyanshh04/priyanshh04/actions/workflows/profile.yml)
